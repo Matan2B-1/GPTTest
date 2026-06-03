@@ -1,2 +1,2 @@
 # GPTTest
-Please follow.
+Hi ChatGPT, can you read me?
